@@ -1,0 +1,41 @@
+app,trends_term,search_tier,trends_interest_chatgpt100,best_app_store_rank,ios_rank,android_rank,chart_score,ratings_count,sw_monthly_visits,sw_global_rank,divergence
+ChatGPT,ChatGPT,dominant,100,1,1,4,100,50253853,5565192005,7,aligned
+Canva,Canva,high,29.9,26,26,33,75,25774660,974544088,31,aligned
+Google Gemini,Google Gemini,moderate,6.6,1,2,1,100,37339064,2903048130,15,downloads_not_search
+Perplexity,Perplexity,moderate,4.5,70,70,,31,2038563,138121735,319,aligned
+Claude,Claude AI,moderate,4.2,11,11,15,90,560196,952576964,39,aligned
+Character.AI,Character AI,moderate,3.1,,,,,2353195,162893310,223,search_not_downloads
+Grammarly,Grammarly,moderate,3,,,,,260801,53976573,510,search_not_downloads
+DeepSeek,DeepSeek,moderate,2.4,4,,4,97,303470,430425473,97,downloads_not_search
+Meta AI,Meta AI,moderate,2,24,24,31,77,,27792052,1390,aligned
+Grok,Grok AI,low,1.4,26,33,26,75,3353546,244858316,92,aligned
+Microsoft Copilot,Microsoft Copilot,low,1.4,24,28,24,77,9012560,131579899,344,downloads_not_search
+Janitor AI,Janitor AI,low,1.4,,,,,,110318994,275,aligned
+Midjourney,Midjourney,low,0.9,,,,,3,10704696,1832,aligned
+QuillBot,QuillBot,low,0.8,,,,,21947,44557587,1032,aligned
+ElevenLabs,ElevenLabs,low,0.7,,,,,138110,35099012,967,aligned
+Cursor,Cursor AI,low,0.6,,,,,,20809908,2328,aligned
+Suno,Suno AI,low,0.5,69,,69,32,1847380,81549885,435,aligned
+Gauth,Gauth,low,0.5,19,19,27,82,1963734,6642951,10047,downloads_not_search
+SpicyChat,SpicyChat,minimal,0.4,,,,,,77564270,382,aligned
+HeyGen,HeyGen,minimal,0.4,,,,,13123,10546982,3501,aligned
+Candy AI,Candy AI,minimal,0.3,,,,,,49962953,925,aligned
+Talkie,Talkie AI,minimal,0.3,,,,,23157,6750440,5784,aligned
+Runway,Runway AI,minimal,0.3,,,,,1368,8196825,4906,aligned
+Kling AI,Kling AI,minimal,0.3,,,,,,3046486,19404,aligned
+Le Chat (Mistral),Mistral AI,minimal,0.2,,,,,,8157356,8970,aligned
+Leonardo AI,Leonardo AI,minimal,0.2,,,,,,10906491,3125,aligned
+Civitai,Civitai,minimal,0.2,,,,,,7548236,6158,aligned
+Remini,Remini,minimal,0.2,,,,,5830912,1167647,40632,aligned
+Otter.ai,Otter AI,minimal,0.2,,,,,41735,6972417,7158,aligned
+Poe,Poe AI,minimal,0.1,,,,,462664,7331769,7359,aligned
+Doubao,Doubao,minimal,0.1,19,19,27,82,,161248932,303,downloads_not_search
+Replika,Replika,minimal,0.1,,,,,525018,744243,67335,aligned
+Chai,Chai AI,minimal,0.1,87,,87,14,796995,1264510,42991,aligned
+Ideogram,Ideogram,minimal,0.1,,,,,14,2795250,11082,aligned
+PhotoRoom,PhotoRoom,minimal,0.1,,,,,3960267,19469439,3074,aligned
+Fotor,Fotor,minimal,0.1,,,,,732044,9194134,5822,aligned
+Hailuo AI,Hailuo AI,minimal,0.1,,,,,,692493,34802,aligned
+Udio,Udio,minimal,0.1,11,,11,90,9,1692371,24227,downloads_not_search
+Brainly,Brainly,minimal,0.1,,,,,4509935,3841506,16659,aligned
+Photomath,Photomath,minimal,0,1,2,1,100,3155274,,,downloads_not_search
