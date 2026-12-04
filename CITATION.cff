@@ -9,21 +9,22 @@ repository-code: "https://github.com/Crawlora-org/search-vs-store-data"
 url: "https://crawlora.net/blog/search-vs-store-2026"
 license: CC-BY-4.0
 date-released: "2026-12-04"
-version: "2"
+version: "3"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.21987676
     description: Concept DOI (always resolves to the latest version)
 abstract: >-
-  Correction (2026-12-04): the files first published without "-v2" carry wrong App
-  Store and Google Play ranks, because apps were matched to chart rows by name; use
-  the "-v2" files. One row per major AI app joining Google search demand (Trends,
-  anchor-normalized to ChatGPT = 100 and bucketed into coarse tiers), best US App
-  Store / Google Play overall chart rank, and SimilarWeb estimated monthly web
-  visits, for 40 curated AI apps on 2026-07-01 and 2026-07-26. In the corrected
-  2026-07-01 snapshot 9 of the 40 apps charted in the US top 100, and among those
-  nine search demand and store rank broadly agreed (rank correlation 0.63, a small
-  sample). The earlier finding that App Store rank was the outlier is withdrawn.
+  Correction (2026-12-04): use only the files ending in "-v3". Files published
+  earlier, without a suffix or ending in "-v2", carry wrong store ranks: apps were
+  first matched to chart rows by name, and Google Play charts captured from
+  2026-06-19 to 2026-09-13 were not reliably the US chart. One row per major AI app
+  joining Google search demand (Trends, anchor-normalized to ChatGPT = 100 and
+  bucketed into coarse tiers), best US iPhone App Store overall chart rank, and
+  SimilarWeb estimated monthly web visits, for 40 curated AI apps on 2026-07-01 and
+  2026-07-26. In the corrected 2026-07-01 snapshot 7 of the 40 apps were in the top
+  100, too few to say whether search demand and store rank agree. Earlier findings
+  that App Store rank was the outlier, or broadly agreed with search, are withdrawn.
   Aggregate and derived figures only; no raw records and no PII.
 keywords:
   - ai-apps

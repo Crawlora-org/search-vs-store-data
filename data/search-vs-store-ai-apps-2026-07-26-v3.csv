@@ -1,0 +1,41 @@
+app,trends_term,search_tier,trends_interest_chatgpt100,best_app_store_rank,ios_rank,android_rank,chart_score,ratings_count,sw_monthly_visits,sw_global_rank,divergence
+ChatGPT,ChatGPT,dominant,100,1,1,,100,60050220,5382301555,7,aligned
+Google Gemini,Google Gemini,moderate,6.9,8,8,,93,40589187,2859123855,17,aligned
+Claude,Claude AI,moderate,4.6,10,10,,91,844799,946768445,37,aligned
+Perplexity,Perplexity,moderate,4.3,77,77,,24,2528313,115813489,370,aligned
+Grammarly,Grammarly,moderate,3,,,,,262044,45846354,604,search_not_downloads
+DeepSeek,DeepSeek,moderate,2.6,,,,,322757,373469487,113,search_not_downloads
+Meta AI,Meta AI,moderate,2.2,30,30,,71,,25583639,1647,aligned
+Grok,Grok AI,moderate,1.5,27,27,,74,4851379,212330659,103,aligned
+Microsoft Copilot,Microsoft Copilot,low,1.4,,,,,,119234936,375,aligned
+Midjourney,Midjourney,low,0.7,,,,,,10040649,1936,aligned
+SpicyChat,SpicyChat,minimal,0.4,,,,,,74085516,401,aligned
+Candy AI,Candy AI,minimal,0.3,,,,,,52339397,868,aligned
+Talkie,Talkie AI,minimal,0.3,,,,,,6422029,6123,aligned
+Leonardo AI,Leonardo AI,minimal,0.2,,,,,,9931072,3263,aligned
+Civitai,Civitai,minimal,0.2,,,,,,6520286,6915,aligned
+Otter.ai,Otter AI,minimal,0.2,,,,,45703,6555066,7376,aligned
+Poe,Poe AI,minimal,0.1,,,,,516242,5978337,8476,aligned
+Replika,Replika,minimal,0.1,,,,,752162,711121,77760,aligned
+Chai,Chai AI,minimal,0.1,,,,,816041,1015952,55197,aligned
+Brainly,Brainly,minimal,0.1,,,,,4755950,2830802,22133,aligned
+Doubao,Doubao,unknown,,,,,,,150642138,317,unknown
+Le Chat (Mistral),Mistral AI,unknown,,,,,,,7624975,9138,unknown
+Character.AI,Character AI,unknown,,,,,,2950627,168784735,192,unknown
+Janitor AI,Janitor AI,unknown,,,,,,,126805876,220,unknown
+Ideogram,Ideogram,unknown,,,,,,416,3036139,10945,unknown
+Remini,Remini,unknown,,,,,,6192213,922419,49020,unknown
+PhotoRoom,PhotoRoom,unknown,,,,,,4198132,19151049,3064,unknown
+Fotor,Fotor,unknown,,,,,,773512,7951690,6513,unknown
+Canva,Canva,unknown,,29,29,,72,29740973,869982097,32,unknown
+Runway,Runway AI,unknown,,,,,,,6515100,6082,unknown
+Kling AI,Kling AI,unknown,,,,,,,2623453,21609,unknown
+Hailuo AI,Hailuo AI,unknown,,,,,,,690175,48013,unknown
+HeyGen,HeyGen,unknown,,,,,,42935,9612813,3814,unknown
+Suno,Suno AI,unknown,,,,,,2359035,70259045,539,unknown
+Udio,Udio,unknown,,,,,,3065,1546644,25585,unknown
+ElevenLabs,ElevenLabs,unknown,,,,,,188755,33603969,1070,unknown
+Cursor,Cursor AI,unknown,,,,,,,22312212,2132,unknown
+QuillBot,QuillBot,unknown,,,,,,24126,34258064,1295,unknown
+Gauth,Gauth,unknown,,,,,,3370863,3993789,15778,unknown
+Photomath,Photomath,unknown,,,,,,3831260,,,unknown
